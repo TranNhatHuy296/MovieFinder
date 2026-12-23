@@ -11,8 +11,37 @@
     ],
   },
   "files": [
-    { "kind": "folder", "path": "MovieFinder", "target-membership": [ "MovieFinder" ] },
     {
+      "kind": "group",
+      "path": "Models",
+      "children": [
+        { "path": "MovieGenre.swift", "target-membership": [ "MovieFinder/compile-sources" ] },
+        { "path": "Movie.swift", "target-membership": [ "MovieFinder/compile-sources" ] },
+        {
+          "kind": "group",
+          "path": "Views",
+          "children": [
+            { "path": "Color+Hex.swift", "target-membership": [ "MovieFinder/compile-sources" ] },
+            { "path": "MovieCardView.swift", "target-membership": [ "MovieFinder/compile-sources" ] },
+            { "path": "TabBarView.swift", "target-membership": [ "MovieFinder/compile-sources" ] },
+            { "path": "GenreChipView.swift", "target-membership": [ "MovieFinder/compile-sources" ] },
+            { "path": "FeaturedMovieCard.swift", "target-membership": [ "MovieFinder/compile-sources" ] },
+            { "path": "HeaderView.swift", "target-membership": [ "MovieFinder/compile-sources" ] },
+            { "path": "ExploreView.swift", "target-membership": [ "MovieFinder/compile-sources" ] },
+            {
+              "kind": "group",
+              "path": "MovieFinder",
+              "children": [
+                { "path": "ContentView.swift", "target-membership": [ "MovieFinder/compile-sources" ] },
+                { "path": "Assets.xcassets", "target-membership": [ "MovieFinder/resources" ] },
+                { "path": "MovieFinderApp.swift", "target-membership": [ "MovieFinder/compile-sources" ] },
+                { "path": "SwiftBasics.swift", "target-membership": [ "MovieFinder/compile-sources" ] },
+              ],
+            },
+          ],
+        },
+      ],
+    }, {
       "kind": "group",
       "name": "Products",
       "children": [
